@@ -1,0 +1,8 @@
+task_number,summary,parent_case_number,dispatch_priority_label,status
+TDT0001010,Technician Dispatch: Receipt printer paper jam and red error LED flashing,EFC0001036,high,Open
+TDT0001008,Technician Dispatch: Frozen Goods Display Chiller #2 displaying AL-HI temperature alarm,EFC0001034,high,Open
+TDT0001007,Technician Dispatch: Frozen Goods Display Chiller #2 displaying AL-HI temperature alarm,EFC0001033,high,Open
+TDT0001006,Technician Dispatch: Not working,EFC0001031,high,Open
+TDT0001005,Receipt printer shuts off intermittently,EFC0001029,high,Open
+TDT0001004,Technician Dispatch: Receipt printer paper jam and red error LED flashing,EFC0001016,high,Open
+TDT0001003,Barcode scanner red laser not firing,,high,Open

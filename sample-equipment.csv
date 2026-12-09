@@ -1,0 +1,12 @@
+asset_tag,equipment,category,store_branch,operational_status
+ASSET-1001,Main Checkout POS #1,pos_terminal,Cebu Downtown Flagship,operational
+ASSET-1002,Express Lane POS #2,pos_terminal,IT Park Express #02,operational
+ASSET-1003,Lane 1 Handheld Barcode Scanner,barcode_scanner,Cebu Downtown Flagship,operational
+ASSET-1004,Stockroom Inventory Scanner #2,barcode_scanner,Mandaue North Hub #03,operational
+ASSET-1005,Lane 1 Thermal Receipt Printer,receipt_printer,Cebu Downtown Flagship,operational
+ASSET-1006,Service Desk Receipt Printer #2,receipt_printer,IT Park Express #02,operational
+ASSET-1007,Dairy Walk-In Cooler Unit A,cold_storage,Cebu Downtown Flagship,operational
+ASSET-1008,Frozen Goods Display Chiller #2,cold_storage,Mandaue North Hub #03,operational
+ASSET-1009,Back-Office Primary Router & Switch,network_cctv,Cebu Downtown Flagship,operational
+ASSET-1010,Entrance & POS Ceiling CCTV NVR,network_cctv,IT Park Express #02,operational
+ASSET-POS-001,POS Terminal #1,pos_terminal,Main Branch,operational

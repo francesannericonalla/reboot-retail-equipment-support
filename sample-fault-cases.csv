@@ -1,0 +1,22 @@
+case_number,equipment,issue_summary,store_branch,category,resolution_status
+EFC0001038,Lane 1 Thermal Receipt Printer,Conveyor belt motor error code E99 with loud grinding noise.,Cebu Downtown Flagship,hardware,self_service
+EFC0001036,Lane 1 Thermal Receipt Printer,Receipt printer paper jam and red error LED flashing,Cebu Downtown Flagship,hardware,escalated
+EFC0001034,Frozen Goods Display Chiller #2,Frozen Goods Display Chiller #2 displaying AL-HI temperature alarm,Mandaue North Hub #03,calibration,escalated
+EFC0001033,Frozen Goods Display Chiller #2,Frozen Goods Display Chiller #2 displaying AL-HI temperature alarm,Mandaue North Hub #03,calibration,escalated
+EFC0001032,Frozen Goods Display Chiller #2,Frozen Goods Display Chiller #2 displaying AL-HI temperature alarm,Mandaue North Hub #03,calibration,self_service
+EFC0001031,Lane 1 Thermal Receipt Printer,Not working,Cebu Downtown Flagship,power,escalated
+EFC0001030,Lane 1 Thermal Receipt Printer,Not working,Cebu Downtown Flagship,hardware,self_service
+EFC0001029,Lane 1 Thermal Receipt Printer,Receipt printer shuts off intermittently,Cebu Downtown Flagship,hardware,escalated
+EFC0001028,Lane 1 Thermal Receipt Printer,Receipt printer shuts off intermittently,Cebu Downtown Flagship,hardware,escalated
+EFC0001027,Lane 1 Thermal Receipt Printer,Receipt printer paper jam and flashing red error light,Cebu Downtown Flagship,hardware,resolved
+EFC0001026,Lane 1 Thermal Receipt Printer,Receipt printer shuts off intermittently,Cebu Downtown Flagship,hardware,self_service
+EFC0001025,Lane 1 Thermal Receipt Printer,Not working,Cebu Downtown Flagship,hardware,awaiting_info
+EFC0001024,Lane 1 Thermal Receipt Printer,Conveyor belt motor error code E99 with loud grinding noise.,Cebu Downtown Flagship,hardware,self_service
+EFC0001023,Lane 1 Thermal Receipt Printer,Conveyor belt motor snapped drive shaft with loud grinding noise.,Cebu Downtown Flagship,hardware,awaiting_info
+EFC0001022,Lane 1 Thermal Receipt Printer,Receipt printer shuts off intermittently,Cebu Downtown Flagship,hardware,self_service
+EFC0001021,Lane 1 Thermal Receipt Printer,Not working,Cebu Downtown Flagship,hardware,awaiting_info
+EFC0001020,Lane 1 Thermal Receipt Printer,Receipt printer paper jam and red error LED flashing,Cebu Downtown Flagship,hardware,resolved
+EFC0001019,Back-Office Primary Router & Switch,Back-Office Primary Router & Switch offline no WAN link LED,Cebu Downtown Flagship,network,self_service
+EFC0001018,Dairy Walk-In Cooler Unit A,Cooler displaying AL-HI temperature alarm at 12C,Cebu Downtown Flagship,calibration,self_service
+EFC0001017,Main Checkout POS #1,POS-E402 freeze on card reader EMV transaction,Cebu Downtown Flagship,software_pos,self_service
+EFC0001016,Lane 1 Thermal Receipt Printer,Receipt printer paper jam and red error LED flashing,Cebu Downtown Flagship,hardware,escalated
